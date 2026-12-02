@@ -30,6 +30,7 @@
 #include "sl_component_catalog.h"
 #include "sl_system_init.h"
 #include "app.h"
+#include "gpio.h"
 
 #include <app_lcd.h>
 #include "lcd.h"
@@ -42,12 +43,41 @@
 #include "sl_system_process_action.h"
 #endif // SL_CATALOG_KERNEL_PRESENT
 
+
+static sl_sleeptimer_timer_handle_t led_timer;
+
+/* Callback gọi tự động mỗi 500ms bởi hardware RTC/SYSRTC */
+static void led_timer_callback(sl_sleeptimer_timer_handle_t *handle, void *data) {
+    (void)handle;
+    (void)data;
+    GPIO_TogglePin(GPIO_PORT_D, 2U);
+}
+
+
 int main(void)
 {
   // Initialize Silicon Labs device, system, service(s) and protocol stack(s).
   // Note that if the kernel is present, processing task(s) will be created by
   // this call.
   sl_system_init();
+  GPIO_EnableClock();
+
+/* 2. Cấu hình LED0 (PD2 trên BRD4180B) */
+  GPIO_Handle_t led0 = {
+      .Port      = GPIO_PORT_D,
+      .Pin       = 2U,
+      .Mode      = GPIO_MODE_PUSH_PULL,
+      .PullOrOut = GPIO_PIN_LOW
+  };
+
+  GPIO_Init(&led0);
+
+  sl_sleeptimer_start_periodic_timer_ms(&led_timer,
+                                            500,
+                                            led_timer_callback,
+                                            NULL,
+                                            0,
+                                            0);
 
   // Initialize the application. For example, create periodic timer(s) or
   // task(s) if the kernel is present.
@@ -61,6 +91,7 @@ int main(void)
     // Do not remove this call: Silicon Labs components process action routine
     // must be called from the super loop.
     sl_system_process_action();
+
 
     // Application process.
     memlcd_app_init();

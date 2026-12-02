@@ -83,7 +83,7 @@ void app_lcd_display_time(uint8_t hours, uint8_t minutes, uint8_t seconds)
   snprintf(time_str, sizeof(time_str), "%02d:%02d:%02d", hours, minutes, seconds);
 
   /* Xóa màn hình */
-  GLIB_clear(&glibContext);
+  //GLIB_clear(&glibContext);
 
   /* In tiêu đề và thời gian */
   GLIB_drawStringOnLine(&glibContext, "Nguyen Ngoc Dung", 1, GLIB_ALIGN_LEFT, 5, 2, true);

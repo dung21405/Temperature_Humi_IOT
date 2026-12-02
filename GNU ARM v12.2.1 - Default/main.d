@@ -3,25 +3,19 @@ main.o: ../main.c \
  /home/dung/SimplicityStudio/v5_workspace/Temperature_Humi_IOT/autogen/sl_component_catalog.h \
  /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/service/system/inc/sl_system_init.h \
  ../app.h \
- /home/dung/SimplicityStudio/v5_workspace/Temperature_Humi_IOT/Mylib/app_lcd.h \
- /home/dung/SimplicityStudio/v5_workspace/Temperature_Humi_IOT/Drivers/lcd.h \
- /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/common/inc/sl_status.h \
- /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/common/inc/sl_common.h \
- /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/common/inc/sl_assert.h \
- /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/CMSIS/Core/Include/cmsis_compiler.h \
- /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/CMSIS/Core/Include/cmsis_gcc.h \
- /home/dung/SimplicityStudio/v5_workspace/Temperature_Humi_IOT/Drivers/lcd_spi.h \
- /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/emlib/inc/em_usart.h \
+ /home/dung/SimplicityStudio/v5_workspace/Temperature_Humi_IOT/Drivers/gpio.h \
  /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/Device/SiliconLabs/EFR32MG21/Include/em_device.h \
  /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/Device/SiliconLabs/EFR32MG21/Include/efr32mg21a020f1024im32.h \
  /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/CMSIS/Core/Include/core_cm33.h \
  /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/CMSIS/Core/Include/cmsis_version.h \
  /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/CMSIS/Core/Include/cmsis_compiler.h \
+ /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/CMSIS/Core/Include/cmsis_gcc.h \
  /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/service/interrupt_manager/inc/arm/cmsis_nvic_virtual.h \
  /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/service/interrupt_manager/inc/sl_interrupt_manager.h \
  /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/common/inc/sl_core.h \
  /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/common/inc/sl_code_classification.h \
  /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/common/inc/sli_code_classification.h \
+ /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/common/inc/sl_status.h \
  /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/CMSIS/Core/Include/mpu_armv8.h \
  /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/Device/SiliconLabs/EFR32MG21/Include/system_efr32mg21.h \
  /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/Device/SiliconLabs/EFR32MG21/Include/efr32mg21_emu.h \
@@ -61,6 +55,12 @@ main.o: ../main.c \
  /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/Device/SiliconLabs/EFR32MG21/Include/efr32mg21_prs_signals.h \
  /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/Device/SiliconLabs/EFR32MG21/Include/efr32mg21_dma_descriptor.h \
  /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/Device/SiliconLabs/EFR32MG21/Include/efr32mg21_ldmaxbar_defines.h \
+ /home/dung/SimplicityStudio/v5_workspace/Temperature_Humi_IOT/Mylib/app_lcd.h \
+ /home/dung/SimplicityStudio/v5_workspace/Temperature_Humi_IOT/Drivers/lcd.h \
+ /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/common/inc/sl_common.h \
+ /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/common/inc/sl_assert.h \
+ /home/dung/SimplicityStudio/v5_workspace/Temperature_Humi_IOT/Drivers/lcd_spi.h \
+ /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/emlib/inc/em_usart.h \
  /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/service/clock_manager/inc/sl_clock_manager.h \
  /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/common/inc/sl_enum.h \
  /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/service/device_manager/inc/sl_device_clock.h \
@@ -75,25 +75,19 @@ main.o: ../main.c \
 /home/dung/SimplicityStudio/v5_workspace/Temperature_Humi_IOT/autogen/sl_component_catalog.h:
 /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/service/system/inc/sl_system_init.h:
 ../app.h:
-/home/dung/SimplicityStudio/v5_workspace/Temperature_Humi_IOT/Mylib/app_lcd.h:
-/home/dung/SimplicityStudio/v5_workspace/Temperature_Humi_IOT/Drivers/lcd.h:
-/home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/common/inc/sl_status.h:
-/home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/common/inc/sl_common.h:
-/home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/common/inc/sl_assert.h:
-/home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/CMSIS/Core/Include/cmsis_compiler.h:
-/home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/CMSIS/Core/Include/cmsis_gcc.h:
-/home/dung/SimplicityStudio/v5_workspace/Temperature_Humi_IOT/Drivers/lcd_spi.h:
-/home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/emlib/inc/em_usart.h:
+/home/dung/SimplicityStudio/v5_workspace/Temperature_Humi_IOT/Drivers/gpio.h:
 /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/Device/SiliconLabs/EFR32MG21/Include/em_device.h:
 /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/Device/SiliconLabs/EFR32MG21/Include/efr32mg21a020f1024im32.h:
 /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/CMSIS/Core/Include/core_cm33.h:
 /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/CMSIS/Core/Include/cmsis_version.h:
 /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/CMSIS/Core/Include/cmsis_compiler.h:
+/home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/CMSIS/Core/Include/cmsis_gcc.h:
 /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/service/interrupt_manager/inc/arm/cmsis_nvic_virtual.h:
 /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/service/interrupt_manager/inc/sl_interrupt_manager.h:
 /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/common/inc/sl_core.h:
 /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/common/inc/sl_code_classification.h:
 /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/common/inc/sli_code_classification.h:
+/home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/common/inc/sl_status.h:
 /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/CMSIS/Core/Include/mpu_armv8.h:
 /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/Device/SiliconLabs/EFR32MG21/Include/system_efr32mg21.h:
 /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/Device/SiliconLabs/EFR32MG21/Include/efr32mg21_emu.h:
@@ -133,6 +127,12 @@ main.o: ../main.c \
 /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/Device/SiliconLabs/EFR32MG21/Include/efr32mg21_prs_signals.h:
 /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/Device/SiliconLabs/EFR32MG21/Include/efr32mg21_dma_descriptor.h:
 /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/Device/SiliconLabs/EFR32MG21/Include/efr32mg21_ldmaxbar_defines.h:
+/home/dung/SimplicityStudio/v5_workspace/Temperature_Humi_IOT/Mylib/app_lcd.h:
+/home/dung/SimplicityStudio/v5_workspace/Temperature_Humi_IOT/Drivers/lcd.h:
+/home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/common/inc/sl_common.h:
+/home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/common/inc/sl_assert.h:
+/home/dung/SimplicityStudio/v5_workspace/Temperature_Humi_IOT/Drivers/lcd_spi.h:
+/home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/emlib/inc/em_usart.h:
 /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/service/clock_manager/inc/sl_clock_manager.h:
 /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/common/inc/sl_enum.h:
 /home/dung/SimplicityStudio/SDKs/simplicity_sdk_5//platform/service/device_manager/inc/sl_device_clock.h:
